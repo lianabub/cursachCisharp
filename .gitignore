@@ -1,0 +1,69 @@
+```
+# Compiled and build artifacts
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.out
+*.ilk
+*.exp
+*.lib
+obj/
+bin/
+Debug/
+Release/
+x64/
+x86/
+
+# Dependencies
+packages/
+node_modules/
+.nuget/
+.nuget/packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# User-specific files
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+dist/
+
+# Data files that might be generated
+*.xml
+*.csv
+*.json
+```
